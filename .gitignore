@@ -1,0 +1,17 @@
+# MATLAB / Simulink build files
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.m~
+
+# Python
+__pycache__/
+
+# LaTeX
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
