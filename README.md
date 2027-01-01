@@ -37,7 +37,7 @@ For the trajectory model, set `mode` in the `traj` function block: 1 = circle, 2
 - `scripts/` controller design (`design_pid_lqr.m`, `simulate_lqr.m`) and plots (`plot_report_figures.m`)
 - `python/` geometry visualisation (`pip install -r requirements.txt`, then `python balancer.py`)
 - `geogebra/` inverse kinematics construction
-- `docs/` LaTeX report and block diagrams
+- `docs/` block diagrams
 
 ## Credits
 - Servo model `simulink/CAD/mg996R_v2.step`: based on "MG996R Servo" from the GrabCAD Community Library,
